@@ -13,10 +13,35 @@
 - 💼 **7+ years** of experience in custom integration development
 - 🏆 **5+ years** as a HubSpot and Zoho admin & developer
 - 🔧 **Admin & Developer** for HubSpot, WordPress, Laravel, Zoho One and Shopify
-- 🔗 **3rd-party integration specialist**: connecting CRMs, stores, websites and business apps through APIs, webhooks and automation
+- 🔗 **3rd-party integration specialist**: I can connect **any platform that has an API** (CRMs, booking systems, accounting tools like QuickBooks, Xero and Zoho Books, ERPs, payment gateways, e-commerce and more) using native connectors, custom code or middleware
 - ⚙️ Setting up, customizing and automating workflows so teams spend less time on manual work
 - 🎨 Love working with design tools like **Figma** and **Adobe XD** to turn designs into working sites and apps
-- 📫 Open to freelance and full-time work. Feel free to reach out!
+- 🚀 Built and published 2 apps on the official **monday.com Marketplace**
+- 🤝 Let's connect to talk about CRM, integrations and marketplace apps!
+
+---
+
+### 📦 Published Apps (monday.com Marketplace)
+
+| App | What it does |
+|-----|--------------|
+| [**HireNowX**](https://monday.com/marketplace/listing/10000862/hirenowx) | AI-powered hiring app (ATS) inside monday.com: resume parsing, applicant scoring, candidate pipelines, interview scheduling |
+| [**MCUtility**](https://monday.com/marketplace/listing/10000892/mcutility) | SMS communication app for monday.com: real-time SMS from boards, contact sync, message templates, SMS credit plans |
+
+---
+
+### 🏅 Certifications
+
+<p align="left">
+<img src="https://img.shields.io/badge/HubSpot-Integrating%20With%20HubSpot%20I%3A%20Foundations-FF7A59?style=flat-square&logo=hubspot&logoColor=white" alt="Integrating With HubSpot I: Foundations" />
+<img src="https://img.shields.io/badge/HubSpot-Data%20Integrations-FF7A59?style=flat-square&logo=hubspot&logoColor=white" alt="Data Integrations" />
+<img src="https://img.shields.io/badge/HubSpot-Content%20Hub%20for%20Marketers-FF7A59?style=flat-square&logo=hubspot&logoColor=white" alt="HubSpot Content Hub for Marketers" />
+<img src="https://img.shields.io/badge/HubSpot-Social%20Media%20Marketing-FF7A59?style=flat-square&logo=hubspot&logoColor=white" alt="Social Media Marketing" />
+<img src="https://img.shields.io/badge/Zoho-Creator-E42527?style=flat-square&logo=zoho&logoColor=white" alt="Zoho Creator" />
+<img src="https://img.shields.io/badge/Zoho-Sign-E42527?style=flat-square&logo=zoho&logoColor=white" alt="Zoho Sign" />
+</p>
+
+📚 **Currently working towards:** Zoho CRM Developer · Zoho CRM Administrator · ManageEngine ServiceDesk Plus
 
 ---
 
@@ -28,6 +53,7 @@
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
 <img src="https://img.shields.io/badge/Zoho%20One-E42527?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho One" />
 <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+<img src="https://img.shields.io/badge/monday.com-FF3D57?style=for-the-badge&logoColor=white" alt="monday.com" />
 </p>
 
 **HubSpot:** CRM setup, custom properties, pipelines, workflows, CMS Hub themes & modules (HubL), forms, APIs & private apps<br/>
@@ -49,8 +75,18 @@
 <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
 <img src="https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white" alt="QuickBooks" />
+<img src="https://img.shields.io/badge/Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white" alt="Xero" />
+<img src="https://img.shields.io/badge/Zoho%20Books-E42527?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho Books" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
+
+**Any platform with an API, any approach:**
+- 🔌 **Native connectors**: built-in HubSpot, Zoho, Shopify and monday.com integrations
+- 💻 **Custom code**: REST/GraphQL APIs, webhooks, OAuth, custom apps in PHP/Laravel and JavaScript
+- 🔄 **Middleware**: Zapier, Make, n8n, Zoho Flow and custom middleware servers
+- 📅 **Platforms connected**: CRMs, booking & scheduling systems, accounting (QuickBooks, Xero, Zoho Books), ERPs, payment gateways (Stripe, PayPal, Razorpay), e-commerce, marketing and SMS tools
 
 ---
 
@@ -85,6 +121,6 @@
 ### 🤝 Connect with me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/dipesh-kumar-456a88190/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/dipesh-kumar-rajak-456a88190/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.facebook.com/dipeshkumar.rajak.568" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
