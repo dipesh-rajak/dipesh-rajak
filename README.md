@@ -3,7 +3,7 @@
 
 <p align="center">
 <b>💼 Currently working at</b><br/>
-<a href="https://www.cloudanalogy.com/" target="_blank"><img src="./Cloud-Analogy-X-Aionos-2_Updated-1.jpg" alt="Cloud Analogy - an AIONOS company" height="50" /></a>
+<a href="https://www.cloudanalogy.com/" target="_blank"><img src="https://raw.githubusercontent.com/dipesh-rajak/dipesh-rajak/main/Cloud-Analogy-X-Aionos-2_Updated-1.jpg" alt="Cloud Analogy - an AIONOS company" height="50" /></a>
 </p>
 <p align="center"><b>7+ years in custom integration development · 5+ years in HubSpot & Zoho</b></p>
 
